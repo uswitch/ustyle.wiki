@@ -4,6 +4,7 @@
 * Responsive typography.
 * Audit current components for usage and usability.
 * Separate docs into a new repo.
+* Move everything uStyle to a new GitHub org(?)
 * BEM syntax everywhere.
 * ES6 JS.
 * Animations.
